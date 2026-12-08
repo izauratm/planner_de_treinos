@@ -166,12 +166,30 @@ O assistente dividiu a jornada em **3 marcos progressivos** e **5 rotinas-chave*
 ## 📸 7. Evidências do Sistema em Funcionamento
 
 ### Visão Geral do Painel e Relações no Notion
-![Painel Principal do Assistente Universal de Planejamento](assets/planner-visao-geral.png)
-*Captura demonstrando as bases `Objetivo Principal`, `Plano de Ação e Rotinas` e `Obstáculos e Alternativas` populadas e interligadas via propriedades `Relation`.*
+Capturas de tela do Notion demonstrando as seguintes bases: 
+
+`Página Principal`
+<img width="1886" height="836" alt="img1" src="https://github.com/user-attachments/assets/bc4b0234-7f22-493c-a970-8be668176978" />
+
+`Objetivo Principal`
+<img width="1755" height="531" alt="img2" src="https://github.com/user-attachments/assets/493e63fb-b9f4-4bb6-afc8-e8488d49ab11" />
+
+`Plano de Ação e Rotinas`
+<img width="1915" height="805" alt="img3" src="https://github.com/user-attachments/assets/d45fd9fc-c19b-4339-b7d0-70f64f8345d3" />
+<img width="1887" height="853" alt="img7" src="https://github.com/user-attachments/assets/eaf599e9-fae1-465a-aa11-458f9d6b3f13" />
+
+`Obstáculos e Alternativas`
+<img width="1912" height="857" alt="img4" src="https://github.com/user-attachments/assets/4bff44f3-ae0e-4892-b884-6b69fa22d0cb" />
+
+`Acompanhamento e Revisões`
+<img width="1887" height="861" alt="img5" src="https://github.com/user-attachments/assets/9acb219a-6727-412b-9072-b9de57f8b15d" />
+
 
 ### Execução de Habilidade e Vinculação com a Biblioteca
-![Execução de Habilidade no Gemini e Notion](assets/habilidade-execucao.png)
-*Demonstração da `Habilidade 1` estruturando o objetivo e estabelecendo o vínculo direto com o ciclo de 82 kg.*
+Demonstração da `Habilidade 1` estruturando o objetivo e estabelecendo o vínculo direto com o ciclo de 82 kg.*
+<img width="1901" height="842" alt="img6" src="https://github.com/user-attachments/assets/1146b80d-56ce-4d19-b2bc-2479715bcfb6" />
+<img width="1897" height="862" alt="img8" src="https://github.com/user-attachments/assets/270cae17-5c2e-46e7-b108-beedb96ffff9" />
+
 
 ---
 
