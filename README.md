@@ -186,7 +186,11 @@ O assistente dividiu a jornada em **3 marcos progressivos** e **5 rotinas-chave*
 
 
 ---
-📎 Link do curso: [DIO.me](https://web.dio.me/home) 
+📌 Links de Referência: 
+- [DIO.me](https://web.dio.me/home)
+- [Notion](https://www.notion.com/)
+- [ChatGPT](https://chatgpt.com/)
+- [Gemini](https://gemini.google.com/)
 
 ---
 ## 📝 Licença
