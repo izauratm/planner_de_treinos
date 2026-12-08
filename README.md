@@ -165,8 +165,6 @@ O assistente dividiu a jornada em **3 marcos progressivos** e **5 rotinas-chave*
 
 ## 📸 7. Evidências do Sistema em Funcionamento
 
-> 💡 **Dica para o seu repositório:** Crie uma pasta `assets/` na raiz do projeto no GitHub, salve suas capturas de tela com os nomes abaixo e os links renderizarão automaticamente no seu portfólio.
-
 ### Visão Geral do Painel e Relações no Notion
 ![Painel Principal do Assistente Universal de Planejamento](assets/planner-visao-geral.png)
 *Captura demonstrando as bases `Objetivo Principal`, `Plano de Ação e Rotinas` e `Obstáculos e Alternativas` populadas e interligadas via propriedades `Relation`.*
