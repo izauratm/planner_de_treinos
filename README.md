@@ -8,8 +8,7 @@
 **Um sistema de planejamento orientado a metas que transforma objetivos abstratos em planos de ação estruturados, rotinas rastreáveis e gestão preventiva de riscos — unindo a arquitetura relacional do Notion à inteligência operacional do Gemini.**
 
 ## Desafio Proposto
-Criação de um Assistente de Planejamento com IA: um Planner no Notion e um conjunto de habilidades que ajudam a tirar qualquer objetivo do papel e manter o plano andando. 
-O desafio foi proposto durante o curso **Santander - Crie seu Assistente de IA** (07 cursos e 01 desafio de projeto) da plataforma de estudos da [Dio.me](https://web.dio.me/).  
+Criação de um Assistente de Planejamento com IA: um sistema composto por um planner no Notion e um conjunto de habilidades inteligentes que auxiliam na definição, organização e acompanhamento de objetivos. Desenvolvido durante o desafio final do curso **Santander - Crie seu Assistente de IA**, da DIO.me. O projeto foi inspirado em outro projeto da mesma plataforma, o **Pitt - Personal Trainer Virtual com IA** (um Assistente Virtual de Treinamento desenvolvido com Inteligência Artificial que atua como um Personal Trainer Virtual), expandindo o conceito de assistência inteligente para o contexto de planejamento pessoal e gestão de metas, com foco em transformar ideias em ações e garantir a execução contínua dos planos.
 
 ---
 
